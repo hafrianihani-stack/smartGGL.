@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelebihan Gula, Garam, dan Lemak - Aplikasi Edukasi</title>
+    <style>
+        /* CSS untuk styling dengan warna cerah */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #E3F2FD; /* Biru muda ringan */
+            color: #333;
+        }
+        
+        header {
+            background-color: #FF69B4; /* Hot pink untuk header */
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 0 0 10px 10px;
+        }
+        
+        nav {
+            background-color: #FF1493; /* Deep pink untuk navigasi */
+            overflow: hidden;
+        }
+        
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #FF69B4; /* Hot pink saat hover */
+        }
+        
+        .content {
+            padding: 20px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+            background-color: #FFCCBC; /* Merah muda ringan */
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .section:hover {
+            transform: scale(1.02);
+        }
+        
+        .interactive {
+            background-color: #FFE0B2; /* Kuning ringan */
+            padding: 10px;
+            border-radius: 5px;
+        }
+        
+        button {
+            background-color: #FFEB3B; /* Kuning cerah */
+            color: #000;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        button:hover {
+            background-color: #FBC02D;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        img {
+            width: 100%;
+            max-width: 300px;
+            border-radius: 8px;
+            transition: transform 0.3s;
+        }
+        
+        img:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Kelebihan Gula, Garam, dan Lemak: Edukasi Kesehatan</h1>
+        <p>Belajar tentang risiko kesehatan dan cara menguranginya secara seru!</p>
+    </header>
+    
+    <nav>
+        <a href="#gula">Gula</a>
+        <a href="#garam">Garam</a>
+        <a href="#lemak">Lemak</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#kalkulator">Kalkulator</a>
+    </nav>
+    
+    <div class="content">
+        <section id="gula" class="section">
+            <h2>Kelebihan Gula</h2>
+            <img src="https://cdn.pixabay.com/photo/2017/06/26/02/48/candy-2443289_1280.jpg" alt="Gambar permen dan minuman manis sebagai sumber gula">
+            <p>Gula adalah sumber energi cepat, tetapi kelebihan konsumsinya dapat menyebabkan obesitas, diabetes tipe 2, dan masalah gigi. Sumber utama gula termasuk minuman manis, makanan olahan, dan camilan.</p>
+            <p><strong>Efek Kesehatan:</strong> Meningkatkan risiko penyakit jantung dan gangguan metabolisme. Rekomendasi: Batasi asupan gula tambahan maksimal 50 gram per hari.</p>
+            <p><strong>Tips:</strong> Pilih buah segar sebagai pengganti gula, baca label makanan, dan kurangi minuman bersoda.</p>
+        </section>
+        
+        <section id="garam" class="section">
+            <h2>Kelebihan Garam</h2>
+            <img src="https://cdn.pixabay.com/photo/2016/12/26/17/41/salt-1930012_1280.jpg" alt="Gambar garam dan makanan asin seperti keripik">
+            <p>Garam (natrium) penting untuk fungsi tubuh, tapi kelebihan dapat menyebabkan tekanan darah tinggi, penyakit jantung, dan stroke. Sumber utama: Makanan cepat saji, makanan kalengan, dan bumbu.</p>
+            <p><strong>Efek Kesehatan:</strong> Meningkatkan retensi air dan beban pada ginjal. Rekomendasi: Asupan harian maksimal 5-6 gram (sekitar 1 sendok teh).</p>
+            <p><strong>Tips:</strong> Gunakan rempah-rempah alami untuk memberi rasa, dan pilih makanan segar daripada olahan.</p>
+        </section>
+        
+        <section id="lemak" class="section">
+            <h2>Kelebihan Lemak</h2>
+            <img src="https://cdn.pixabay.com/photo/2016/03/05/19/02/appetite-1238259_1280.jpg" alt="Gambar makanan berlemak seperti burger dan alpukat">
+            <p>Lemak dibutuhkan untuk energi dan kesehatan sel, tetapi kelebihan lemak jenuh atau trans (dari makanan goreng dan margarin) dapat menyebabkan obesitas, kolesterol tinggi, dan penyakit jantung. Lemak baik (seperti dari ikan dan kacang) justru bermanfaat.</p>
+            <p><strong>Efek Kesehatan:</strong> Menumpuk lemak di pembuluh darah dan meningkatkan risiko serangan jantung. Rekomendasi: Batasi lemak jenuh kurang dari 10% asupan kalori harian.</p>
+            <p><strong>Tips:</strong> Pilih metode memasak sehat seperti mengukus atau memanggang, dan konsumsi lemak sehat dari alpukat atau minyak zaitun.</p>
+        </section>
+        
+        <section id="quiz" class="section interactive">
+            <h2>Quiz Interaktif</h2>
+            <p>Jawab 5 pertanyaan berikut untuk menguji pengetahuan Anda!</p>
+            <button onclick="showQuiz()">Mulai Quiz</button>
+            <div id="quizContent" class="hidden">
+                <p>1. Apa efek utama kelebihan gula?</p>
+                <input type="radio" name="q1" value="a"> a) Meningkatkan energi<br>
+                <input type="radio" name="q1" value="b"> b) Menyebabkan diabetes<br>
+                <input type="radio" name="q1" value="c"> c) Meningkatkan kekebalan tubuh<br>
+                
+                <p>2. Apa risiko utama kelebihan garam?</p>
+                <input type="radio" name="q2" value="a"> a) Tekanan darah tinggi<br>
+                <input type="radio" name="q2" value="b"> b) Meningkatkan energi<br>
+                <input type="radio" name="q2" value="c"> c) Menyebabkan obesitas<br>
+                
+                <p>3. Apa manfaat lemak sehat?</p>
+                <input type="radio" name="q3" value="a"> a) Menyebabkan kolesterol tinggi<br>
+                <input type="radio" name="q3" value="b"> b) Menambah berat badan<br>
+                <input type="radio" name="q3" value="c"> c) Mendukung kesehatan jantung<br>
+                
+                <p>4. Berapa rekomendasi asupan gula harian maksimal untuk dewasa?</p>
+                <input type="radio" name="q4" value="a"> a) 100 gram<br>
+                <input type="radio" name="q4" value="b"> b) 50 gram<br>
+                <input type="radio" name="q4" value="c"> c) 25 gram<br>
+                
+                <p>5. Bagaimana cara mengurangi lemak jenuh?</p>
+                <input type="radio" name="q5" value="a"> a) Memilih makanan panggang<br>
+                <input type="radio" name="q5" value="b"> b) Meningkatkan makanan goreng<br>
+                <input type="radio" name="q5" value="c"> c) Menambah garam<br>
+                
+                <button onclick="checkAnswer()">Kirim Jawaban</button>
+                <p id="quizResult"></p>
+            </div>
+        </section>
+        
+        <section id="kalkulator" class="section interactive">
+            <h2>Kalkulator Asupan Harian</h2>
+            <p>Masukkan usia Anda untuk menghitung asupan maksimal gula, garam, dan lemak yang direkomendasikan (berdasar pedoman umum WHO).</p>
+            <label for="usia">Usia (tahun):</label>
+            <input type="number" id="usia" min="1"><br>
+            <button onclick="hitungAsupan()">Hitung</button>
+            <p id="hasilKalkulator"></p>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2023 Aplikasi Edukasi Kesehatan. Sumber: WHO dan Kementerian Kesehatan RI. Kunjungi <a href="https://www.who.int" target="_blank">WHO</a> untuk info lebih lanjut.</p>
+    </footer>
+    
+    <script>
+        function showQuiz() {
+            document.getElementById('quizContent').classList.remove('hidden');
+        }
+        
+        function checkAnswer() {
+            const answers = [
+                { name: 'q1', correct: 'b' }, // Efek gula
+                { name: 'q2', correct: 'a' }, // Risiko garam
+                { name: 'q3', correct: 'c' }, // Manfaat lemak sehat
+                { name: 'q4', correct: 'b' }, // Rekomendasi gula
+                { name: 'q5', correct: 'a' }  // Cara mengurangi lemak jenuh
+            ];
+            
+            let score = 0;
+            answers.forEach(q => {
+                const selected = document.querySelector(`input[name="${q.name}"]:checked`);
+                if (selected && selected.value === q.correct) {
+                    score++;
+                }
+            });
+            
+            const totalQuestions = answers.length;
+            document.getElementById('quizResult').innerHTML = `Anda benar ${score} dari ${totalQuestions} pertanyaan!`;
+        }
+        
+        function hitungAsupan() {
+            var usia = document.getElementById('usia').value;
+            if (usia >= 1 && usia <= 18) {
+                document.getElementById('hasilKalkulator').innerHTML = 
+                    "Untuk usia " + usia + " tahun:<br>" +
+                    "- Gula maksimal: 25 gram/hari<br>" +
+                    "- Garam maksimal: 3-4 gram/hari<br>" +
+                    "- Lemak jenuh: Kurang dari 5% kalori harian.";
+            } else if (usia > 18) {
+                document.getElementById('hasilKalkulator').innerHTML = 
+                    "Untuk usia " + usia + " tahun:<br>" +
+                    "- Gula maksimal: 50 gram/hari<br>" +
+                    "- Garam maksimal: 5-6 gram/hari<br>" +
+                    "- Lemak jenuh: Kurang dari 10% kalori harian.";
+            } else {
+                document.getElementById('hasilKalkulator').innerHTML = "Masukkan usia yang valid.";
+            }
+        }
+    </script>
+</body>
+</html>
